@@ -1,0 +1,176 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    font-variation-settings: 'opsz' 32;
+    font-display: swap;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply text-white antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    line-height: 1.5;
+    background-color: #000;
+    min-height: 100vh;
+  }
+
+  h1 { 
+    @apply font-extrabold;
+    font-size: clamp(2.25rem, 4vw, 3.5rem);
+  }
+  h2 { 
+    @apply font-bold;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+  }
+  h3 { 
+    @apply font-bold;
+    font-size: clamp(1.25rem, 2.5vw, 1.375rem);
+  }
+  h4, h5, h6 { @apply font-semibold; }
+  
+  p {
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+    line-height: 1.6;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --radius: 1rem;
+  }
+}
+
+/* Focus rings */
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-sky-400/60 focus:ring-offset-2 focus:ring-offset-black transition-all duration-200;
+}
+
+/* Smooth hover effects */
+.hover-lift {
+  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_rgba(0,0,0,0.35)];
+}
+
+/* Product hero images */
+.product-hero img, .product-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px;
+}
+
+/* Site logo sizing */
+.site-logo {
+  height: 36px;
+  max-height: 40px;
+}
+
+@media (min-width: 640px) {
+  .site-logo {
+    height: 40px;
+  }
+}
+
+/* Card styles */
+.card-base {
+  @apply rounded-xl border border-white/10 bg-zinc-900/50 backdrop-blur shadow-[0_8px_24px_rgba(0,0,0,0.25)] transition-all duration-300;
+}
+
+.card-premium {
+  @apply card-base hover:bg-zinc-800/60 hover:border-white/15;
+}
+
+.card {
+  background: #0f1317;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+}
+
+/* Button styles */
+.btn-primary {
+  @apply bg-sky-500 hover:bg-sky-600 text-white font-semibold transition-all duration-200 focus-ring rounded-xl h-[52px] px-6;
+}
+
+.btn-outline {
+  @apply border border-white/20 text-white hover:bg-white/5 transition-all duration-200 focus-ring rounded-xl h-[52px] px-6;
+}
+
+/* Prose styling for product body content */
+.prose h3 {
+  @apply text-xl font-semibold text-white mt-8 mb-4 first:mt-0;
+}
+
+.prose p {
+  @apply text-white/90 leading-relaxed mb-4;
+}
+
+/* Spacing system - 8pt grid */
+.space-8 { @apply space-y-2; }
+.space-16 { @apply space-y-4; }
+.space-24 { @apply space-y-6; }
+.space-32 { @apply space-y-8; }
+.space-48 { @apply space-y-12; }
+.space-64 { @apply space-y-16; }
+
+/* Touch targets */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Loading skeleton */
+.skeleton {
+  @apply animate-pulse bg-zinc-800/50 rounded;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  .hover-lift,
+  .transition-all {
+    transition: none;
+  }
+}
+

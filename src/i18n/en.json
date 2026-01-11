@@ -1,0 +1,193 @@
+{
+  "nav": {
+    "about": "About",
+    "products": "Products",
+    "contact": "Contact"
+  },
+  "cta": {
+    "getQuote": "Get a quote",
+    "viewProjects": "View projects",
+    "submitRequest": "Submit request",
+    "backToCatalog": "Back to catalog",
+    "sendDrawings": "Send drawings",
+    "contactUs": "Contact us",
+    "viewAll": "View all",
+    "learnMore": "Learn more",
+    "allContacts": "All contacts"
+  },
+  "hero": {
+    "title": "Precision metal fabrication from idea to series production",
+    "subtitle": ""
+  },
+  "sections": {
+    "services": "Services",
+    "about": "About ISON LT",
+    "contact": "Get in touch",
+    "certifications": "Certificates and standards",
+    "relatedProducts": "Related products",
+    "faq": "Frequently asked questions"
+  },
+  "catalog": {
+    "title": "Product catalog",
+    "categories": "Categories",
+    "searchPlaceholder": "Search products...",
+    "view": "View",
+    "viewProduct": "View product",
+    "found": "Products found",
+    "allProducts": "Other Custom Projects",
+    "allProductsSubtitle": "Individual solutions according to client needs",
+    "noProducts": "No products found",
+    "tryDifferent": "Try a different search term",
+    "getQuote": "Get a quote",
+    "notFound": "Category not found",
+    "backToCategories": "Back to categories",
+    "productTypes": "Product types"
+  },
+  "product": {
+    "backToCatalog": "Back to catalog",
+    "specs": "Technical specifications",
+    "applications": "Applications",
+    "materials": "Materials",
+    "options": "Options",
+    "requestQuote": "Request a quote",
+    "description": "Description",
+    "features": "Features",
+    "quality": "Quality",
+    "notFound": "Product not found",
+    "backToProducts": "Back to product catalog"
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Get in touch with us in any way convenient for you",
+    "quoteModalDescription": "Leave your contacts, describe your needs and attach drawings. We will respond by email within 24 hours.",
+    "contactInfo": "Contact information",
+    "name": "Full name",
+    "company": "Company (optional)",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Describe your needs: quantities, materials, deadlines, special requirements...",
+    "files": "Drawings & documents",
+    "filesHint": "Drag files here or click",
+    "filesSupported": "STEP, DXF, DWG, PDF (up to 25 MB)",
+    "attachedFiles": "Attached files:",
+    "formSubject": "ISON LT contact form",
+    "privacy": "I agree with the privacy policy and data processing for request handling purposes.",
+    "privacyLink": "privacy policy",
+    "send": "Send message",
+    "sending": "Sending...",
+    "workingHours": "Working hours",
+    "workingTime": "Mon-Fri: 8:00-17:00",
+    "followUs": "Follow us",
+    "quickRequest": "Quick request",
+    "quickRequestDesc": "Leave your contacts and we'll get in touch."
+  },
+  "about": {
+    "title": "About ISON LT",
+    "description": "ISON LT is a metal fabrication partner in Lithuania. We perform sheet metal cutting, CNC machining, bending, welding, surface finishing and final assembly. We work with Lithuanian and EU clients, ensuring quality and deadlines.",
+    "experience": "years of experience",
+    "orders": "completed orders",
+    "onTime": "on-time deliveries"
+  },
+  "services": {
+    "sheetCutting": {
+      "title": "Sheet metal cutting",
+      "description": "Fiber laser and plasma cutting. Part cutting according to DXF/DWG drawings."
+    },
+    "bendingForming": {
+      "title": "Bending and forming",
+      "description": "CNC press brakes, high precision and repeatability for all parts."
+    },
+    "cncMachining": {
+      "title": "CNC machining",
+      "description": "Milling, turning; aluminum, steel, stainless steel, brass."
+    },
+    "welding": {
+      "title": "Welding",
+      "description": "MIG/MAG/TIG processes. Certified welders according to EN standards."
+    },
+    "surfaceFinishing": {
+      "title": "Surface preparation and coating",
+      "description": "Sandblasting, powder coating, galvanizing through partners."
+    },
+    "assemblyLogistics": {
+      "title": "Assembly and logistics",
+      "description": "Assembly of components, packaging, delivery in Lithuania and EU."
+    }
+  },
+  "forms": {
+    "required": "Please agree to the privacy policy",
+    "fileSizeError": "File size cannot exceed 25 MB",
+    "fileTypeError": "Only STEP, DXF, DWG, PDF files are supported",
+    "success": "Thank you! Your request has been sent. We'll contact you by email within 24 hours.",
+    "successContact": "Thank you! We'll contact you by email.",
+    "error": "Error sending request. Please try again.",
+    "cancel": "Cancel",
+    "close": "Close"
+  },
+  "footer": {
+    "description": "Precision metal fabrication in Lithuania: sheet metal cutting, CNC machining, bending, welding, surface finishing and assembly.",
+    "quickLinks": "Quick links",
+    "privacyPolicy": "Privacy policy",
+    "cookieSettings": "Cookie settings",
+    "followUs": "Follow us",
+    "allRightsReserved": "All rights reserved.",
+    "companyInfo": "MB \"ISON LT\" | Company code: 305645068 | VAT code: LT100013497315"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "Sorry, but the page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to home",
+    "viewProducts": "View products"
+  },
+  "certifications": {
+    "iso9001": "Quality management system ensures consistent process control",
+    "en1090": "Steel construction manufacturing certificate according to EU standards",
+    "wpsWpqr": "Welding procedure specifications and qualifications",
+    "materialTraceability": {
+      "name": "Material traceability",
+      "description": "Complete documentation of material origin and quality control"
+    },
+    "measurementProtocols": {
+      "name": "Measurement protocols",
+      "description": "Precise measurement reports for each product"
+    }
+  },
+  "categories": {
+    "all": {
+      "title": "All products",
+      "subtitle": "Complete product catalog"
+    },
+    "buckets": {
+      "title": "Buckets",
+      "subtitle": "Universal buckets for loaders"
+    },
+    "grapples": {
+      "title": "Grapples & Clamshells",
+      "subtitle": "Gripping solutions"
+    },
+    "spreaders": {
+      "title": "Spreaders & Mixers",
+      "subtitle": "Spreading and mixing equipment"
+    },
+    "blades": {
+      "title": "Blades & Ploughs",
+      "subtitle": "Grading and cleaning equipment"
+    },
+    "trailers": {
+      "title": "Trailers & Transport",
+      "subtitle": "Transportation solutions"
+    },
+    "mounting": {
+      "title": "Mounting & Attachments",
+      "subtitle": "Mounting solutions"
+    },
+    "containers": {
+      "title": "Containers",
+      "subtitle": "Hardox containers"
+    },
+    "special": {
+      "title": "Special & Miscellaneous",
+      "subtitle": "Specialized solutions"
+    }
+  }
+}

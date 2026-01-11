@@ -1,0 +1,23 @@
+{
+  "name": "ISON LT - Preciziška metalo gamyba",
+  "short_name": "ISON LT",
+  "description": "CNC apdirbimas, lakštinio metalo pjovimas, lenkimas, suvirinimas ir paviršiaus padengimas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "/images/ison.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/ison.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,1098 @@
+[
+  {
+    "slug": "universalaus-krautuvo-kausas",
+    "image": "/images/products/buckets/universalaus-krautuvo-kausas-main.webp",
+    "name": {
+      "lt": "Universalaus krautuvo kaušas",
+      "en": "Universal loader bucket",
+      "ru": "Универсальный ковш погрузчика"
+    },
+    "excerpt": {
+      "lt": "Tvirtas frontalinio/teleskopinio krautuvo kaušas kasdieniams darbams.",
+      "en": "Robust bucket for front/telescopic loaders for daily work.",
+      "ru": "Прочный ковш для фронтальных/телескопических погрузчиков."
+    },
+    "description": {
+      "lt": "Universalaus panaudojimo kibiras frontaliniams, teleskopiniams bei ratiniams krautuvams. Sustiprintos šoninės sienelės ir dugnas, papildomos standumo juostos po apačia.",
+      "en": "Universal bucket for front, telescopic and wheel loaders. Reinforced side walls and bottom with additional stiffening strips underneath.",
+      "ru": "Универсальный ковш для фронтальных, телескопических и колесных погрузчиков. Усиленные боковые стенки и дно с дополнительными ребрами жесткости."
+    },
+    "features": {
+      "lt": ["Žemės, skaldos, sniego, birių medžiagų krovimas", "Tinka daugeliui populiarių pakabinimų", "S355 arba Hardox 450/500 peiliai", "Tūris/plotis pagal poreikį"],
+      "en": ["Soil, gravel, snow, bulk material handling", "Fits many popular quick-hitch systems", "S355 or Hardox 450/500 cutting edges", "Volume/width according to requirements"],
+      "ru": ["Работа с грунтом, щебнем, снегом, сыпучими материалами", "Подходит для многих популярных быстросъемов", "Режущие кромки S355 или Hardox 450/500", "Объем/ширина по требованию"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "ekskavatoriaus-planiravimo-kausas",
+    "image": "/images/products/buckets/ekskavatoriaus-planiravimo-kausas-main.webp",
+    "name": {
+      "lt": "Ekskavatoriaus planiravimo kaušas",
+      "en": "Excavator grading bucket",
+      "ru": "Планировочный ковш экскаватора"
+    },
+    "excerpt": {
+      "lt": "Ilgas plokščias dugnas idealiai lygina šlaitus ir aikšteles.",
+      "en": "Long flat bottom ideally grades slopes and areas.",
+      "ru": "Длинное плоское дно идеально планирует склоны и площадки."
+    },
+    "description": {
+      "lt": "Planiravimo kaušas su ilgu, lygiu dugnu idealiai tinka šlaitams ir aikštelėms lyginti. Sulenktos šoninės plokštės padeda dirbti prie kreivinių, nekliudant galiniais kampais.",
+      "en": "Grading bucket with long, flat bottom ideally suited for leveling slopes and areas. Curved side plates help work on curves without rear corners interfering.",
+      "ru": "Планировочный ковш с длинным плоским дном идеально подходит для выравнивания склонов и площадок. Изогнутые боковые пластины помогают работать на поворотах."
+    },
+    "features": {
+      "lt": ["Landšafto formavimas", "Pakrančių/šlaitų lyginimas", "Planiravimas", "Užpiltų plotų tvarkymas"],
+      "en": ["Landscape shaping", "Shore/slope leveling", "Grading", "Backfilled area management"],
+      "ru": ["Формирование ландшафта", "Выравнивание берегов/склонов", "Планировка", "Обработка засыпанных участков"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Modelis", "Plotis, mm", "Aukštis, mm", "Tūris, l", "Svoris, kg", "Mašinos svoris, t"],
+        "en": ["Model", "Width, mm", "Height, mm", "Volume, l", "Weight, kg", "Machine weight, t"],
+        "ru": ["Модель", "Ширина, мм", "Высота, мм", "Объем, л", "Масса, кг", "Масса машины, т"]
+      },
+      "rows": [
+        ["SB-150", "1500", "945", "650", "540", "10–16"]
+      ]
+    }
+  },
+  {
+    "slug": "hidraulinis-planiravimo-kausas",
+    "image": "/images/products/buckets/hidraulinis-planiravimo-kausas-main.webp",
+    "name": {
+      "lt": "Hidraulinis planiravimo kaušas",
+      "en": "Hydraulic tilt bucket",
+      "ru": "Гидравлический планировочный ковш"
+    },
+    "excerpt": {
+      "lt": "Sprendimas darbui kampu. Jungiamas prie standartinės greitos jungties ir mašinos pagalbinės hidraulikos.",
+      "en": "Solution for angled work. Connects to standard quick hitch and machine auxiliary hydraulics.",
+      "ru": "Решение для работы под углом. Подключается к стандартному быстросъему и вспомогательной гидравлике."
+    },
+    "description": {
+      "lt": "Hidraulinis planiravimo kaušas – sprendimas darbui kampu. Jis jungiamas prie standartinės greitos jungties/pin'ų ir mašinos pagalbinės (aux/hammer) hidraulikos, todėl greitai paruošiamas darbui.",
+      "en": "Hydraulic tilt bucket – solution for angled work. It connects to standard quick hitch/pins and machine auxiliary (aux/hammer) hydraulics, making it quick to prepare for work.",
+      "ru": "Гидравлический поворотный ковш – решение для работы под углом. Подключается к стандартному быстросъему/пальцам и вспомогательной гидравлике машины."
+    },
+    "features": {
+      "lt": ["Šlaitų formavimas", "Griovių kraštų lyginimas", "Sunkiai pasiekiamos vietos", "Dvipusis posvyris"],
+      "en": ["Slope shaping", "Ditch edge leveling", "Hard-to-reach places", "Two-way tilt"],
+      "ru": ["Формирование склонов", "Выравнивание краев канав", "Труднодоступные места", "Двусторонний поворот"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Modelis", "Plotis, mm", "Aukštis, mm", "Tūris, l", "Svoris, kg", "Mašinos svoris, t"],
+        "en": ["Model", "Width, mm", "Height, mm", "Volume, l", "Weight, kg", "Machine weight, t"],
+        "ru": ["Модель", "Ширина, мм", "Высота, мм", "Объем, л", "Масса, кг", "Масса машины, т"]
+      },
+      "rows": [
+        ["TB-150H", "1500", "562", "190", "240", "6–10"]
+      ]
+    }
+  },
+  {
+    "slug": "padeklu-sakes",
+    "image": "/images/products/mounting/padeklu-sakes-main.webp",
+    "name": {
+      "lt": "Padėklų šakės",
+      "en": "Pallet forks",
+      "ru": "Вилы для поддонов"
+    },
+    "excerpt": {
+      "lt": "Universalios šakės ratiniam krautuvui ar ekskavatoriui.",
+      "en": "Universal forks for wheel loader or excavator.",
+      "ru": "Универсальные вилы для колесного погрузчика или экскаватора."
+    },
+    "description": {
+      "lt": "Universalios padėklų šakės – priedas, leidžiantis ratiniam krautuvui ar ekskavatoriui atlikti daugumą krautuvo/telehandler'io funkcijų be papildomų investicijų. CE ženklinimas, gamyba Lietuvoje.",
+      "en": "Universal pallet forks – attachment allowing wheel loaders or excavators to perform most forklift/telehandler functions without additional investment. CE marking, manufactured in Lithuania.",
+      "ru": "Универсальные вилы для поддонов – навесное оборудование, позволяющее колесным погрузчикам или экскаваторам выполнять большинство функций погрузчика без дополнительных инвестиций."
+    },
+    "features": {
+      "lt": ["Statyba, ūkis, sandėliavimas", "Montavimas į priekinį krautuvą", "Keičiamas darbinis plotis", "Tvirtas rėmas"],
+      "en": ["Construction, agriculture, warehousing", "Mounting to front loader", "Adjustable working width", "Robust frame"],
+      "ru": ["Строительство, сельское хозяйство, складирование", "Монтаж на фронтальный погрузчик", "Регулируемая рабочая ширина", "Прочная рама"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Modelis", "Plotis, mm", "Keliamoji galia, kg"],
+        "en": ["Model", "Width, mm", "Lifting capacity, kg"],
+        "ru": ["Модель", "Ширина, мм", "Грузоподъемность, кг"]
+      },
+      "rows": [
+        ["PF 12-25", "1200", "2500"],
+        ["PF 12-50", "1200", "5000"]
+      ]
+    }
+  },
+  {
+    "slug": "sakinio-krautuvo-savivarte-talpa",
+    "image": "/images/products/special/sakinio-krautuvo-savivarte-talpa-main.webp",
+    "name": {
+      "lt": "Šakinio krautuvo savivartė talpa",
+      "en": "Forklift self-dumping hopper",
+      "ru": "Самосвальный бункер для погрузчика"
+    },
+    "excerpt": {
+      "lt": "Tvirta savivartė dėžė skirta darbui su šakiniu krautuvu.",
+      "en": "Robust self-dumping box designed for forklift work.",
+      "ru": "Прочный самосвальный ящик для работы с вилочным погрузчиком."
+    },
+    "description": {
+      "lt": "Savivartis bunkeris, fiksuojamas ant šakių ir saugiai išverčiamas trosu arba pedalu. Tinka visiems standartiniams šakiniams krautuvams.",
+      "en": "Self-dumping hopper that mounts on forks and safely dumps with cable or pedal. Fits all standard forklifts.",
+      "ru": "Самосвальный бункер, устанавливаемый на вилы и безопасно опрокидываемый тросом или педалью. Подходит для всех стандартных погрузчиков."
+    },
+    "features": {
+      "lt": ["Atliekos, metalo drožlės", "Biri medžiaga", "Tvarkingas surinkimas", "Greitas išvertimas"],
+      "en": ["Waste, metal chips", "Bulk material", "Neat collection", "Quick dumping"],
+      "ru": ["Отходы, металлическая стружка", "Сыпучий материал", "Аккуратный сбор", "Быстрая разгрузка"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "atv-utv-smelio-barstytuvas",
+    "image": "/images/products/spreaders/atv-utv-smelio-barstytuvas-main.webp",
+    "name": {
+      "lt": "ATV/UTV smėlio barstytuvas",
+      "en": "ATV/UTV sand spreader",
+      "ru": "Разбрасыватель песка ATV/UTV"
+    },
+    "excerpt": {
+      "lt": "SP-100 modelis, jungiamas prie vilkimo kilpos.",
+      "en": "SP-100 model, connects to tow hitch.",
+      "ru": "Модель SP-100, подключается к буксирной петле."
+    },
+    "description": {
+      "lt": "ISON-LT SP-100 barstytuvas jungiamas prie vilkimo kilpos ir tinka visiems ATV/UTV ar mažiems traktoriams. Skirtas takams, šaligatviams, kiemams.",
+      "en": "ISON-LT SP-100 spreader connects to tow hitch and fits all ATV/UTV or small tractors. Designed for paths, sidewalks, yards.",
+      "ru": "Разбрасыватель ISON-LT SP-100 подключается к буксирной петле и подходит для всех ATV/UTV или малых тракторов. Предназначен для дорожек, тротуаров, дворов."
+    },
+    "features": {
+      "lt": ["2–8 mm frakcijos", "Sausas smėlis ar skalda", "Paprasta konstrukcija", "Ekonomiškas sprendimas"],
+      "en": ["2–8 mm fractions", "Dry sand or gravel", "Simple construction", "Economical solution"],
+      "ru": ["Фракции 2–8 мм", "Сухой песок или щебень", "Простая конструкция", "Экономичное решение"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Modelis", "Darbinis plotis, mm", "Ilgis, mm", "Aukštis, mm", "Plotis, mm", "Tūris, l", "Svoris, kg", "Ratai"],
+        "en": ["Model", "Working width, mm", "Length, mm", "Height, mm", "Width, mm", "Volume, l", "Weight, kg", "Wheels"],
+        "ru": ["Модель", "Рабочая ширина, мм", "Длина, мм", "Высота, мм", "Ширина, мм", "Объем, л", "Масса, кг", "Колеса"]
+      },
+      "rows": [
+        ["SP-100", "1000", "1890", "730", "1390", "290", "90", "4.00-8\""]
+      ]
+    }
+  },
+  {
+    "slug": "atv-utv-sniego-peilis",
+    "image": "/images/products/blades/atv-utv-sniego-peilis-main.webp",
+    "name": {
+      "lt": "ATV/UTV sniego peilis",
+      "en": "ATV/UTV snow plow",
+      "ru": "Снегоочиститель ATV/UTV"
+    },
+    "excerpt": {
+      "lt": "Tvirtas sniego peilis keturračiams.",
+      "en": "Robust snow plow for ATVs.",
+      "ru": "Прочный снегоочиститель для квадроциклов."
+    },
+    "description": {
+      "lt": "Tvirtas sniego peilis keturračiams (ATV/UTV). Greitas montavimas, patikimas darbas kiemuose, takuose ir teritorijose.",
+      "en": "Robust snow plow for ATVs/UTVs. Quick mounting, reliable work in yards, paths and areas.",
+      "ru": "Прочный снегоочиститель для квадроциклов/UTV. Быстрый монтаж, надежная работа во дворах, на дорожках и территориях."
+    },
+    "features": {
+      "lt": ["Guminė ašmenų juosta", "Individualūs tvirtinimai", "Patogus valdymas", "Tvirta konstrukcija"],
+      "en": ["Rubber blade strip", "Individual mountings", "Convenient control", "Robust construction"],
+      "ru": ["Резиновая полоса лезвия", "Индивидуальные крепления", "Удобное управление", "Прочная конструкция"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Modelis", "Ilgis, mm", "Aukštis, mm", "Svoris, kg"],
+        "en": ["Model", "Length, mm", "Height, mm", "Weight, kg"],
+        "ru": ["Модель", "Длина, мм", "Высота, мм", "Масса, кг"]
+      },
+      "rows": [
+        ["SB-120", "1500", "490", "50"],
+        ["SB-180", "1800", "490", "70"]
+      ]
+    }
+  },
+  {
+    "slug": "hardox-kablio-keltuvo-konteineriai",
+    "image": "/images/products/hardox-kablio-keltuvo-konteineriai/hardox-hooklift-containers.jpg",
+    "name": {
+      "lt": "Hardox kablio keltuvo konteineriai",
+      "en": "Hardox hooklift containers",
+      "ru": "Контейнеры Hardox для крюкового подъемника"
+    },
+    "excerpt": {
+      "lt": "Hook-lift konteineriai, gaminami pagal individualius poreikius.",
+      "en": "Hook-lift containers manufactured according to individual needs.",
+      "ru": "Контейнеры для крюкового подъемника, изготавливаемые по индивидуальным потребностям."
+    },
+    "description": {
+      "lt": "HARDOX hook lift konteineriai įvairiems tikslams. Gaminame pagal individualius poreikius – nuo vienetinių sprendimų iki mažų serijų pagal brėžinius ar 3D modelius.",
+      "en": "HARDOX hook lift containers for various purposes. We manufacture according to individual needs – from single solutions to small series according to drawings or 3D models.",
+      "ru": "Контейнеры HARDOX для крюкового подъемника различного назначения. Изготавливаем по индивидуальным потребностям – от единичных решений до малых серий по чертежам или 3D моделям."
+    },
+    "features": {
+      "lt": ["Atviri ir uždari konteineriai", "Savivarčiai su galiniu bortu", "Sustiprintos grindys", "Specialios paskirties sprendimai"],
+      "en": ["Open and closed containers", "Self-dumping with rear gate", "Reinforced floors", "Special purpose solutions"],
+      "ru": ["Открытые и закрытые контейнеры", "Самосвальные с задним бортом", "Усиленные полы", "Решения специального назначения"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "dvieju-zandu-kausas",
+    "image": "/images/products/grapples/dvieju-zandu-kausas-main.webp",
+    "name": {
+      "lt": "Dviejų žandų kaušas (Clamshell)",
+      "en": "Clamshell bucket",
+      "ru": "Грейферный ковш (Clamshell)"
+    },
+    "excerpt": {
+      "lt": "Universalus griebtuvas biriems ir gabaliniams kroviniams.",
+      "en": "Universal grapple for bulk and piece materials.",
+      "ru": "Универсальный грейфер для сыпучих и штучных грузов."
+    },
+    "description": {
+      "lt": "Universalus griebtuvas biriems ir gabaliniams kroviniams – su nuimamomis šoninėmis plokštėmis, rotatoriumi ir individualiu pakabinimu pagal poreikį.",
+      "en": "Universal grapple for bulk and piece materials – with removable side plates, rotator and individual mounting as needed.",
+      "ru": "Универсальный грейфер для сыпучих и штучных грузов – со съемными боковыми пластинами, ротатором и индивидуальным креплением по потребности."
+    },
+    "features": {
+      "lt": ["Akmenų, trinkelių, metalo laužo krovimas", "Medžiagų tvarkymas statybose", "Uostų, sandėlių darbai", "Perrūšiavimo aikštelių darbai"],
+      "en": ["Loading stones, pavers, scrap metal", "Material handling in construction", "Port and warehouse work", "Sorting yard operations"],
+      "ru": ["Погрузка камней, брусчатки, металлолома", "Обработка материалов в строительстве", "Работы в портах и складах", "Операции на сортировочных площадках"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Tipas", "Darb. slėgis (bar)", "Tūris (l)", "Ilgis (mm)", "Plotis (mm)", "Aukštis (mm)", "Aukštis iki virš. plokštės (mm)"],
+        "en": ["Type", "Working pressure (bar)", "Volume (l)", "Length (mm)", "Width (mm)", "Height (mm)", "Height to top plate (mm)"],
+        "ru": ["Тип", "Рабочее давление (бар)", "Объем (л)", "Длина (мм)", "Ширина (мм)", "Высота (мм)", "Высота до верхней пластины (мм)"]
+      },
+      "rows": [
+        ["CB-350", "200", "350", "1400", "560", "590", "910"],
+        ["CB-500", "200", "500", "1600", "800", "620", "960"],
+        ["CB-700", "200", "700", "1600", "1060", "620", "960"]
+      ]
+    }
+  },
+  {
+    "slug": "saugos-kopeteles-su-platforma",
+    "image": "/images/products/saugos-kopeteles-su-platforma/Saugos kopecios su platforma copy.jpg",
+    "name": {
+      "lt": "Saugos kopėčios su platforma",
+      "en": "Safety ladder with platform",
+      "ru": "Лестница безопасности с платформой"
+    },
+    "excerpt": {
+      "lt": "Lankstomos, su apsauginiu aptvaru, pramoniniam naudojimui.",
+      "en": "Foldable, with safety enclosure, for industrial use.",
+      "ru": "Складные, с защитным ограждением, для промышленного использования."
+    },
+    "description": {
+      "lt": "Prie konstrukcijų tvirtinamos saugos kopėčios su viršutine platforma ir turėklais. Medžiaga: cinkuotas plienas arba nerūdijantis plienas.",
+      "en": "Safety ladders mounted to structures with top platform and handrails. Material: galvanized steel or stainless steel.",
+      "ru": "Лестницы безопасности, крепящиеся к конструкциям с верхней платформой и поручнями. Материал: оцинкованная сталь или нержавеющая сталь."
+    },
+    "features": {
+      "lt": ["Pramonės objektai", "Aptarnavimo aikštelės", "Stogai", "Karštai cinkuotas plienas"],
+      "en": ["Industrial facilities", "Service platforms", "Rooftops", "Hot-dip galvanized steel"],
+      "ru": ["Промышленные объекты", "Сервисные площадки", "Крыши", "Горячеоцинкованная сталь"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "stogo-santvaru-presas",
+    "image": "/images/products/stogo-santvaru-presas/Stogo santvaru presas copy copy.jpg",
+    "name": {
+      "lt": "Stogo santvarų presas",
+      "en": "Roof truss press",
+      "ru": "Пресс для стропильных ферм"
+    },
+    "excerpt": {
+      "lt": "Kompaktiškas hidraulinis presas santvarų plokštelėms.",
+      "en": "Compact hydraulic press for truss plates.",
+      "ru": "Компактный гидравлический пресс для стропильных пластин."
+    },
+    "description": {
+      "lt": "Kompaktiškas hidraulinis presas medinių santvarų plokštelėms.",
+      "en": "Compact hydraulic press for wooden truss plates.",
+      "ru": "Компактный гидравлический пресс для деревянных стропильных пластин."
+    },
+    "features": {
+      "lt": ["Stalių cechai", "Santvarų gamyba", "Didelės serijos", "Vienetiniai projektai"],
+      "en": ["Carpentry workshops", "Truss production", "Large series", "Individual projects"],
+      "ru": ["Столярные цеха", "Производство ферм", "Большие серии", "Индивидуальные проекты"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "atv-utv-priekabos",
+    "image": "/images/products/trailers/atv-utv-priekabos-main.webp",
+    "name": {
+      "lt": "ATV/UTV priekabos",
+      "en": "ATV/UTV trailers",
+      "ru": "Прицепы ATV/UTV"
+    },
+    "excerpt": {
+      "lt": "Priekabos ATV/UTV ar mažiems traktoriams: savivartė, medienai, 2-in-1.",
+      "en": "Trailers for ATV/UTV or small tractors: self-dumping, for wood, 2-in-1.",
+      "ru": "Прицепы для ATV/UTV или малых тракторов: самосвальные, для древесины, 2-в-1."
+    },
+    "description": {
+      "lt": "Tvirtos priekabos ATV/UTV ar mažiems traktoriams: savivartė, medienai ir 2-in-1.",
+      "en": "Robust trailers for ATV/UTV or small tractors: self-dumping, for wood and 2-in-1.",
+      "ru": "Прочные прицепы для ATV/UTV или малых тракторов: самосвальные, для древесины и 2-в-1."
+    },
+    "features": {
+      "lt": ["Tvirtas rėmas ir važiuoklė", "Greitas aptarnavimas", "Atsarginės dalys", "Individualūs sprendimai"],
+      "en": ["Robust frame and chassis", "Quick service", "Spare parts", "Individual solutions"],
+      "ru": ["Прочная рама и ходовая часть", "Быстрое обслуживание", "Запасные части", "Индивидуальные решения"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Modelis", "Deklaruojama keliamoji galia", "Techninė keliamoji galia", "Savasis svoris", "Kėbulo ilgis", "Kėbulo plotis", "Ašių skaičius"],
+        "en": ["Model", "Declared payload", "Technical payload", "Own weight", "Body length", "Body width", "Number of axles"],
+        "ru": ["Модель", "Заявленная грузоподъемность", "Техническая грузоподъемность", "Собственная масса", "Длина кузова", "Ширина кузова", "Количество осей"]
+      },
+      "rows": [
+        ["D-2", "750 kg", "900 kg", "210 kg", "1500 mm", "1000 mm", "2"],
+        ["D-3", "750 kg", "900 kg", "230 kg", "1800 mm", "1200 mm", "2"]
+      ]
+    }
+  },
+  {
+    "slug": "mobilios-rampos",
+    "image": "/images/products/trailers/mobilios-rampos-main.webp",
+    "name": {
+      "lt": "Mobilios rampos (7–15 t)",
+      "en": "Mobile ramps (7–15 t)",
+      "ru": "Мобильные рампы (7–15 т)"
+    },
+    "excerpt": {
+      "lt": "Tvirta konstrukcija, reguliuojamas aukštis.",
+      "en": "Robust construction, adjustable height.",
+      "ru": "Прочная конструкция, регулируемая высота."
+    },
+    "description": {
+      "lt": "Mobilios rampos su 7–15 tonų apkrova. Tvirta konstrukcija, reguliuojamas aukštis pagal poreikį.",
+      "en": "Mobile ramps with 7–15 ton load capacity. Robust construction, adjustable height as needed.",
+      "ru": "Мобильные рампы с грузоподъемностью 7–15 тонн. Прочная конструкция, регулируемая высота по потребности."
+    },
+    "features": {
+      "lt": ["7–15 t apkrova", "Reguliuojamas aukštis", "Mobili konstrukcija", "Tvirtas rėmas"],
+      "en": ["7–15 t load capacity", "Adjustable height", "Mobile construction", "Robust frame"],
+      "ru": ["Нагрузка 7–15 т", "Регулируемая высота", "Мобильная конструкция", "Прочная рама"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "stacionarios-rampos",
+    "image": "/images/products/trailers/stacionarios-rampos-main.webp",
+    "name": {
+      "lt": "Stacionarios rampos (7–20 t)",
+      "en": "Stationary ramps (7–20 t)",
+      "ru": "Стационарные рампы (7–20 т)"
+    },
+    "excerpt": {
+      "lt": "Stacionarios rampos su 7–20 t apkrova.",
+      "en": "Stationary ramps with 7–20 t load capacity.",
+      "ru": "Стационарные рампы с нагрузкой 7–20 т."
+    },
+    "description": {
+      "lt": "Stacionarios rampos su 7–20 tonų apkrova. Tvirtinamos prie pastatų ar platformų.",
+      "en": "Stationary ramps with 7–20 ton load capacity. Mounted to buildings or platforms.",
+      "ru": "Стационарные рампы с грузоподъемностью 7–20 тонн. Крепятся к зданиям или платформам."
+    },
+    "features": {
+      "lt": ["7–20 t apkrova", "Stacionari konstrukcija", "Tvirtinimas prie pastatų", "Ilgalaikis naudojimas"],
+      "en": ["7–20 t load capacity", "Stationary construction", "Building mounting", "Long-term use"],
+      "ru": ["Нагрузка 7–20 т", "Стационарная конструкция", "Крепление к зданиям", "Долгосрочное использование"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "konteinerio-rampa-krautuvams",
+    "image": "/images/products/trailers/konteinerio-rampa-krautuvams-main.webp",
+    "name": {
+      "lt": "Konteinerio rampa krautuvams (5–12 t)",
+      "en": "Container ramp for forklifts (5–12 t)",
+      "ru": "Рампа для контейнеров для погрузчиков (5–12 т)"
+    },
+    "excerpt": {
+      "lt": "Kompaktiška rampa darbui su jūrinių konteinerių riba.",
+      "en": "Compact ramp for working with shipping container edge.",
+      "ru": "Компактная рампа для работы с краем морских контейнеров."
+    },
+    "description": {
+      "lt": "Konteinerio rampa krautuvams su 5–12 tonų apkrova. Kompaktiška rampa darbui su jūrinių konteinerių riba.",
+      "en": "Container ramp for forklifts with 5–12 ton load capacity. Compact ramp for working with shipping container edge.",
+      "ru": "Рампа для контейнеров для погрузчиков с грузоподъемностью 5–12 тонн. Компактная рампа для работы с краем морских контейнеров."
+    },
+    "features": {
+      "lt": ["5–12 t apkrova", "Darbas su konteineriais", "Kompaktiška konstrukcija", "Krautuvų pritaikymas"],
+      "en": ["5–12 t load capacity", "Container work", "Compact construction", "Forklift adaptation"],
+      "ru": ["Нагрузка 5–12 т", "Работа с контейнерами", "Компактная конструкция", "Адаптация для погрузчиков"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "stumiamas-smelio-barstytuvas-sp60",
+    "image": "/images/products/spreaders/stumiamas-smelio-barstytuvas-sp60-main.webp",
+    "name": {
+      "lt": "Stumiamas smėlio barstytuvas SP-60",
+      "en": "Pushed sand spreader SP-60",
+      "ru": "Толкаемый разбрасыватель песка SP-60"
+    },
+    "excerpt": {
+      "lt": "Paprastas barstytuvas su padangomis varomu volu.",
+      "en": "Simple spreader with tire-driven roller.",
+      "ru": "Простой разбрасыватель с приводным валом от колес."
+    },
+    "description": {
+      "lt": "Stumiamas smėlio barstytuvas SP-60. Paprastas barstytuvas su padangomis varomu volu.",
+      "en": "Pushed sand spreader SP-60. Simple spreader with tire-driven roller.",
+      "ru": "Толкаемый разбрасыватель песка SP-60. Простой разбрасыватель с приводным валом от колес."
+    },
+    "features": {
+      "lt": ["Paprastas valdymas", "Ratų varomas volas", "Kompaktiškas", "Ekonomiškas"],
+      "en": ["Simple control", "Wheel-driven roller", "Compact", "Economical"],
+      "ru": ["Простое управление", "Приводной вал от колес", "Компактный", "Экономичный"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "krautuvu-sniego-kausas",
+    "image": "/images/products/buckets/krautuvu-sniego-kausas-main.webp",
+    "name": {
+      "lt": "Krautuvų sniego kaušas (mechaninis / hidraulinis)",
+      "en": "Forklift snow bucket (mechanical / hydraulic)",
+      "ru": "Снежный ковш для погрузчиков (механический / гидравлический)"
+    },
+    "excerpt": {
+      "lt": "Kaušas su mechaniniu arba hidrauliniu vertimu.",
+      "en": "Bucket with mechanical or hydraulic tilting.",
+      "ru": "Ковш с механическим или гидравлическим наклоном."
+    },
+    "description": {
+      "lt": "Krautuvų sniego kaušas su mechaniniu arba hidrauliniu vertimu. Skirtas sniego valymui ir transportavimui.",
+      "en": "Forklift snow bucket with mechanical or hydraulic tilting. Designed for snow clearing and transport.",
+      "ru": "Снежный ковш для погрузчиков с механическим или гидравлическим наклоном. Предназначен для уборки и транспортировки снега."
+    },
+    "features": {
+      "lt": ["Mechaninis/hidraulinis vertimas", "Sniego valymas", "Transportavimas", "Tvirta konstrukcija"],
+      "en": ["Mechanical/hydraulic tilting", "Snow clearing", "Transport", "Robust construction"],
+      "ru": ["Механический/гидравлический наклон", "Уборка снега", "Транспортировка", "Прочная конструкция"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "daugiafunkcis-griebtuvas-hardox",
+    "image": "/images/products/grapples/daugiafunkcis-griebtuvas-hardox-main.webp",
+    "name": {
+      "lt": "Daugiafunkcis griebtuvas/kaušas (HARDOX)",
+      "en": "Multi-function grapple/bucket (HARDOX)",
+      "ru": "Многофункциональный грейфер/ковш (HARDOX)"
+    },
+    "excerpt": {
+      "lt": "Gali veikti kaip standartinis griebtuvas.",
+      "en": "Can work as standard grapple.",
+      "ru": "Может работать как стандартный грейфер."
+    },
+    "description": {
+      "lt": "Daugiafunkcis griebtuvas/kaušas iš HARDOX plieno. Gali veikti kaip standartinis griebtuvas arba kaušas.",
+      "en": "Multi-function grapple/bucket made from HARDOX steel. Can work as standard grapple or bucket.",
+      "ru": "Многофункциональный грейфер/ковш из стали HARDOX. Может работать как стандартный грейфер или ковш."
+    },
+    "features": {
+      "lt": ["HARDOX plienas", "Daugiafunkcis", "Griebtuvas ir kaušas", "Aukšta kokybė"],
+      "en": ["HARDOX steel", "Multi-functional", "Grapple and bucket", "High quality"],
+      "ru": ["Сталь HARDOX", "Многофункциональный", "Грейфер и ковш", "Высокое качество"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "betono-maisymo-kausas",
+    "image": "/images/products/buckets/betono-maisymo-kausas-main.webp",
+    "name": {
+      "lt": "Betono maišymo kaušas (skid/wheel/telehandler/excavator)",
+      "en": "Concrete mixing bucket (skid/wheel/telehandler/excavator)",
+      "ru": "Ковш для смешивания бетона (skid/wheel/telehandler/excavator)"
+    },
+    "excerpt": {
+      "lt": "Maišo betoną vietoje, Hardox 450 maišymo elementai.",
+      "en": "Mixes concrete on site, Hardox 450 mixing elements.",
+      "ru": "Смешивает бетон на месте, смешивающие элементы Hardox 450."
+    },
+    "description": {
+      "lt": "Betono maišymo kaušas skid steer, ratiniams krautuvams, telehandleriams ir ekskavatoriams. Maišo betoną vietoje, Hardox 450 maišymo elementai.",
+      "en": "Concrete mixing bucket for skid steer, wheel loaders, telehandlers and excavators. Mixes concrete on site, Hardox 450 mixing elements.",
+      "ru": "Ковш для смешивания бетона для мини-погрузчиков, колесных погрузчиков, телескопических погрузчиков и экскаваторов. Смешивает бетон на месте, смешивающие элементы Hardox 450."
+    },
+    "features": {
+      "lt": ["Betono maišymas vietoje", "Hardox 450 elementai", "Universalus tvirtinimas", "Aukšta kokybė"],
+      "en": ["On-site concrete mixing", "Hardox 450 elements", "Universal mounting", "High quality"],
+      "ru": ["Смешивание бетона на месте", "Элементы Hardox 450", "Универсальное крепление", "Высокое качество"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "dvieju-zandu-kausas-cbs",
+    "image": "/images/products/grapples/dvieju-zandu-kausas-cbs-main.webp",
+    "name": {
+      "lt": "Dviejų žandų kaušas (CBS serija)",
+      "en": "Clamshell bucket (CBS series)",
+      "ru": "Грейферный ковш (серия CBS)"
+    },
+    "excerpt": {
+      "lt": "Sulankstomas, su rotatoriumi ar kitais pakabinimo variantais.",
+      "en": "Foldable, with rotator or other mounting options.",
+      "ru": "Складной, с ротатором или другими вариантами крепления."
+    },
+    "description": {
+      "lt": "Dviejų žandų kaušas CBS serijos. Sulankstomas, su rotatoriumi ar kitais pakabinimo variantais.",
+      "en": "Clamshell bucket CBS series. Foldable, with rotator or other mounting options.",
+      "ru": "Грейферный ковш серии CBS. Складной, с ротатором или другими вариантами крепления."
+    },
+    "features": {
+      "lt": ["CBS serija", "Sulankstomas", "Rotatorius", "Įvairūs pakabinimai"],
+      "en": ["CBS series", "Foldable", "Rotator", "Various mountings"],
+      "ru": ["Серия CBS", "Складной", "Ротатор", "Различные крепления"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "lengvu-medziagu-kausas",
+    "image": "/images/products/buckets/lengvu-medziagu-kausas-main.webp",
+    "name": {
+      "lt": "Lengvų medžiagų kaušas",
+      "en": "Light material bucket",
+      "ru": "Ковш для легких материалов"
+    },
+    "excerpt": {
+      "lt": "Didelio tūrio kaušas grūdams, pjuvenoms, kompostui.",
+      "en": "Large volume bucket for grain, sawdust, compost.",
+      "ru": "Ковш большого объема для зерна, опилок, компоста."
+    },
+    "description": {
+      "lt": "Lengvų medžiagų kaušas. Didelio tūrio kaušas grūdams, pjuvenoms, kompostui ir kitoms lengvoms medžiagoms.",
+      "en": "Light material bucket. Large volume bucket for grain, sawdust, compost and other light materials.",
+      "ru": "Ковш для легких материалов. Ковш большого объема для зерна, опилок, компоста и других легких материалов."
+    },
+    "features": {
+      "lt": ["Didelis tūris", "Lengvos medžiagos", "Grūdai, pjuvenos", "Kompostas"],
+      "en": ["Large volume", "Light materials", "Grain, sawdust", "Compost"],
+      "ru": ["Большой объем", "Легкие материалы", "Зерно, опилки", "Компост"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "universalus-kausas-su-griebtuvu",
+    "image": "/images/products/buckets/universalus-kausas-su-griebtuvu-main.webp",
+    "name": {
+      "lt": "Universalus kaušas su griebtuvu (UBG serija)",
+      "en": "Universal bucket with grapple (UBG series)",
+      "ru": "Универсальный ковш с грейфером (серия UBG)"
+    },
+    "excerpt": {
+      "lt": "Kaušas su hidrauliniu griebtuvu, sustiprintu dugnu.",
+      "en": "Bucket with hydraulic grapple, reinforced bottom.",
+      "ru": "Ковш с гидравлическим грейфером, усиленное дно."
+    },
+    "description": {
+      "lt": "Universalus kaušas su griebtuvu UBG serijos. Kaušas su hidrauliniu griebtuvu, sustiprintu dugnu.",
+      "en": "Universal bucket with grapple UBG series. Bucket with hydraulic grapple, reinforced bottom.",
+      "ru": "Универсальный ковш с грейфером серии UBG. Ковш с гидравлическим грейфером, усиленное дно."
+    },
+    "features": {
+      "lt": ["UBG serija", "Hidraulinis griebtuvas", "Sustiprintas dugnas", "Universalus"],
+      "en": ["UBG series", "Hydraulic grapple", "Reinforced bottom", "Universal"],
+      "ru": ["Серия UBG", "Гидравлический грейфер", "Усиленное дно", "Универсальный"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "akmenu-zvyro-kausas",
+    "image": "/images/products/grapples/akmenu-zvyro-kausas-main.webp",
+    "name": {
+      "lt": "Akmenų–žvyro kaušas (STB serija)",
+      "en": "Stone-gravel bucket (STB series)",
+      "ru": "Ковш для камней и гравия (серия STB)"
+    },
+    "excerpt": {
+      "lt": "Kaušas akmenims, žvyro ir birioms frakcijoms.",
+      "en": "Bucket for stones, gravel and bulk fractions.",
+      "ru": "Ковш для камней, гравия и сыпучих фракций."
+    },
+    "description": {
+      "lt": "Akmenų–žvyro kaušas STB serijos. Kaušas akmenims, žvyro ir birioms frakcijoms.",
+      "en": "Stone-gravel bucket STB series. Bucket for stones, gravel and bulk fractions.",
+      "ru": "Ковш для камней и гравия серии STB. Ковш для камней, гравия и сыпучих фракций."
+    },
+    "features": {
+      "lt": ["STB serija", "Akmenys, žvyras", "Birios frakcijos", "Tvirta konstrukcija"],
+      "en": ["STB series", "Stones, gravel", "Bulk fractions", "Robust construction"],
+      "ru": ["Серия STB", "Камни, гравий", "Сыпучие фракции", "Прочная конструкция"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "lyginimo-kausas",
+    "image": "/images/products/buckets/lyginimo-kausas-main.webp",
+    "name": {
+      "lt": "Lyginimo kaušas (LB serija)",
+      "en": "Leveling bucket (LB series)",
+      "ru": "Планировочный ковш (серия LB)"
+    },
+    "excerpt": {
+      "lt": "Žemės lyginimo kaušas su ilgu dugnu.",
+      "en": "Ground leveling bucket with long bottom.",
+      "ru": "Ковш для выравнивания грунта с длинным дном."
+    },
+    "description": {
+      "lt": "Lyginimo kaušas LB serijos. Žemės lyginimo kaušas su ilgu dugnu.",
+      "en": "Leveling bucket LB series. Ground leveling bucket with long bottom.",
+      "ru": "Планировочный ковш серии LB. Ковш для выравнивания грунта с длинным дном."
+    },
+    "features": {
+      "lt": ["LB serija", "Žemės lyginimas", "Ilgas dugnas", "Tikslus darbas"],
+      "en": ["LB series", "Ground leveling", "Long bottom", "Precise work"],
+      "ru": ["Серия LB", "Выравнивание грунта", "Длинное дно", "Точная работа"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "sniego-plugas-krautuvui",
+    "image": "/images/products/blades/sniego-plugas-krautuvui-main.webp",
+    "name": {
+      "lt": "Sniego plūgas krautuvui (ant šakių)",
+      "en": "Snow plow for forklift (on forks)",
+      "ru": "Снегоочиститель для погрузчика (на вилах)"
+    },
+    "excerpt": {
+      "lt": "Tvirtinamas ant šakių, reguliuojamas kampas, Hardox peilis.",
+      "en": "Mounts on forks, adjustable angle, Hardox blade.",
+      "ru": "Крепится на вилы, регулируемый угол, лезвие Hardox."
+    },
+    "description": {
+      "lt": "Sniego plūgas krautuvui, tvirtinamas ant šakių. Reguliuojamas kampas, Hardox peilis.",
+      "en": "Snow plow for forklift, mounts on forks. Adjustable angle, Hardox blade.",
+      "ru": "Снегоочиститель для погрузчика, крепится на вилы. Регулируемый угол, лезвие Hardox."
+    },
+    "features": {
+      "lt": ["Tvirtinimas ant šakių", "Reguliuojamas kampas", "Hardox peilis", "Krautuvų pritaikymas"],
+      "en": ["Fork mounting", "Adjustable angle", "Hardox blade", "Forklift adaptation"],
+      "ru": ["Крепление на вилы", "Регулируемый угол", "Лезвие Hardox", "Адаптация для погрузчика"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "universalus-griebtuvai-hardox",
+    "image": "/images/products/grapples/universalus-griebtuvai-hardox-main.webp",
+    "name": {
+      "lt": "Universalūs griebtuvai (Hardox)",
+      "en": "Universal grapples (Hardox)",
+      "ru": "Универсальные грейферы (Hardox)"
+    },
+    "excerpt": {
+      "lt": "Griebtuvai rąstams, akmenims, atliekoms.",
+      "en": "Grapples for logs, stones, waste.",
+      "ru": "Грейферы для бревен, камней, отходов."
+    },
+    "description": {
+      "lt": "Universalūs griebtuvai iš Hardox plieno. Griebtuvai rąstams, akmenims, atliekoms.",
+      "en": "Universal grapples made from Hardox steel. Grapples for logs, stones, waste.",
+      "ru": "Универсальные грейферы из стали Hardox. Грейферы для бревен, камней, отходов."
+    },
+    "features": {
+      "lt": ["Hardox plienas", "Rąstai, akmenys", "Atliekos", "Universalus"],
+      "en": ["Hardox steel", "Logs, stones", "Waste", "Universal"],
+      "ru": ["Сталь Hardox", "Бревна, камни", "Отходы", "Универсальный"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "kelmu-rovimo-sakes",
+    "image": "https://qaijzxrvdpdzjvdkxkbk.supabase.co/storage/v1/object/public/durpynotechnikairpriedai/ekskavatoriausgreblys1.jpg",
+    "images": [
+      "https://qaijzxrvdpdzjvdkxkbk.supabase.co/storage/v1/object/public/durpynotechnikairpriedai/ekskavatoriausgreblys1.jpg",
+      "https://qaijzxrvdpdzjvdkxkbk.supabase.co/storage/v1/object/public/durpynotechnikairpriedai/ekskavatoriausgreblys2.jpg",
+      "https://qaijzxrvdpdzjvdkxkbk.supabase.co/storage/v1/object/public/durpynotechnikairpriedai/ekskavatoriausgreblys3.jpg",
+      "https://qaijzxrvdpdzjvdkxkbk.supabase.co/storage/v1/object/public/durpynotechnikairpriedai/ekskavatoriausgreblys4.jpg",
+      "https://qaijzxrvdpdzjvdkxkbk.supabase.co/storage/v1/object/public/durpynotechnikairpriedai/ekskavatoriausgreblys5.jpg",
+      "https://qaijzxrvdpdzjvdkxkbk.supabase.co/storage/v1/object/public/durpynotechnikairpriedai/ekskavatoriausgreblys6.jpg"
+    ],
+    "name": {
+      "lt": "Kelmų rovimo šakės",
+      "en": "Stump digging forks",
+      "ru": "Вилы для выкорчевывания пней"
+    },
+    "excerpt": {
+      "lt": "Šakės iš Hardox 450 su hidraulinėmis žnyplėmis.",
+      "en": "Forks from Hardox 450 with hydraulic clamps.",
+      "ru": "Вилы из Hardox 450 с гидравлическими зажимами."
+    },
+    "description": {
+      "lt": "Kelmų rovimo šakės iš Hardox 450 su hidraulinėmis žnyplėmis.",
+      "en": "Stump digging forks from Hardox 450 with hydraulic clamps.",
+      "ru": "Вилы для выкорчевывания пней из Hardox 450 с гидравлическими зажимами."
+    },
+    "features": {
+      "lt": ["Hardox 450", "Hidraulinės žnyplės", "Kelmų rovimas", "Tvirta konstrukcija"],
+      "en": ["Hardox 450", "Hydraulic clamps", "Stump digging", "Robust construction"],
+      "ru": ["Hardox 450", "Гидравлические зажимы", "Выкорчевывание пней", "Прочная конструкция"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Modelis", "Plotis, mm", "Gylis, mm", "Aukštis, mm", "Svoris, kg", "Nagai / dantys, vnt.", "Tinkama mašinos masė, t"],
+        "en": ["Model", "Width, mm", "Depth, mm", "Height, mm", "Weight, kg", "Claws / teeth, pcs", "Suitable machine weight, t"],
+        "ru": ["Модель", "Ширина, мм", "Глубина, мм", "Высота, мм", "Масса, кг", "Когти / зубья, шт.", "Подходящая масса машины, т"]
+      },
+      "rows": [
+        ["STB-70", "710", "782", "720", "320", "4", "6–12"],
+        ["STB-100", "1020", "870", "620", "650", "5", "14–28"]
+      ]
+    }
+  },
+  {
+    "slug": "krautuvu-sakes-telehandler",
+    "image": "/images/products/mounting/krautuvu-sakes-telehandler-main.webp",
+    "name": {
+      "lt": "Krautuvų šakės – telehandler/ratiniams",
+      "en": "Loader forks – telehandler/wheel loaders",
+      "ru": "Вилы погрузчика – телескопические/колесные"
+    },
+    "excerpt": {
+      "lt": "Tvirtos šakės teleskopiniams ir ratiniams krautuvams.",
+      "en": "Robust forks for telescopic and wheel loaders.",
+      "ru": "Прочные вилы для телескопических и колесных погрузчиков."
+    },
+    "description": {
+      "lt": "Krautuvų šakės teleskopiniams ir ratiniams krautuvams. Tvirtos šakės teleskopiniams ir ratiniams krautuvams.",
+      "en": "Loader forks for telescopic and wheel loaders. Robust forks for telescopic and wheel loaders.",
+      "ru": "Вилы погрузчика для телескопических и колесных погрузчиков. Прочные вилы для телескопических и колесных погрузчиков."
+    },
+    "features": {
+      "lt": ["Telehandler/ratiniai", "Tvirtos šakės", "Universalus tvirtinimas", "Aukšta kokybė"],
+      "en": ["Telehandler/wheel", "Robust forks", "Universal mounting", "High quality"],
+      "ru": ["Телескопические/колесные", "Прочные вилы", "Универсальное крепление", "Высокое качество"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "zemes-valymo-greblys",
+    "image": "/images/products/blades/zemes-valymo-greblys-main.webp",
+    "name": {
+      "lt": "Ekskavatoriaus grėblys",
+      "en": "Excavator rake",
+      "ru": "Грабли для экскаватора"
+    },
+    "excerpt": {
+      "lt": "Universalus grėblys žemės valymo ir rūšiavimo darbams.",
+      "en": "Universal rake for land clearing and sorting work.",
+      "ru": "Универсальные грабли для расчистки и сортировки земли."
+    },
+    "description": {
+      "lt": "Universalus grėblys žemės valymo ir rūšiavimo darbams. Efektyvus akmenų, šaknų ir šiukšlių šalinimas.",
+      "en": "Universal rake for land clearing and sorting work. Efficient removal of stones, roots and debris.",
+      "ru": "Универсальные грабли для расчистки и сортировки земли. Эффективное удаление камней, корней и мусора."
+    },
+    "features": {
+      "lt": ["Žemės valymas", "Rūšiavimo darbai", "Akmenų šalinimas", "Šaknų valymas"],
+      "en": ["Land clearing", "Sorting work", "Stone removal", "Root clearing"],
+      "ru": ["Расчистка земли", "Сортировочные работы", "Удаление камней", "Очистка корней"]
+    },
+    "specsTable": {
+      "headers": {
+        "lt": ["Modelis", "Plotis, mm", "Gylis, mm", "Aukštis, mm", "Svoris, kg", "Nagai / dantys, vnt.", "Tinkama mašinos masė, t"],
+        "en": ["Model", "Width, mm", "Depth, mm", "Height, mm", "Weight, kg", "Claws / teeth, pcs", "Suitable machine weight, t"],
+        "ru": ["Модель", "Ширина, мм", "Глубина, мм", "Высота, мм", "Масса, кг", "Когти / зубья, шт.", "Подходящая масса машины, т"]
+      },
+      "rows": [
+        ["R-300", "3000", "878", "460", "420", "11", "16–20"],
+        ["R-2000", "2000", "1107", "520", "640", "6", "16–22"]
+      ]
+    }
+  },
+  {
+    "slug": "rastu-griebtuvas",
+    "image": "/images/products/grapples/rastu-griebtuvas-main.webp",
+    "name": {
+      "lt": "Rąstų griebtuvas",
+      "en": "Log grapple",
+      "ru": "Грейфер для бревен"
+    },
+    "excerpt": {
+      "lt": "Su 1 arba 2 hidrauliniais cilindrais, apsaugotais nuo pažeidimų.",
+      "en": "With 1 or 2 hydraulic cylinders, protected from damage.",
+      "ru": "С 1 или 2 гидравлическими цилиндрами, защищенными от повреждений."
+    },
+    "description": {
+      "lt": "Rąstų griebtuvas su 1 arba 2 hidrauliniais cilindrais, apsaugotais nuo pažeidimų.",
+      "en": "Log grapple with 1 or 2 hydraulic cylinders, protected from damage.",
+      "ru": "Грейфер для бревен с 1 или 2 гидравлическими цилиндрами, защищенными от повреждений."
+    },
+    "features": {
+      "lt": ["1-2 hidrauliniai cilindrai", "Apsauga nuo pažeidimų", "Rąstų griebimas", "Patikima konstrukcija"],
+      "en": ["1-2 hydraulic cylinders", "Damage protection", "Log gripping", "Reliable construction"],
+      "ru": ["1-2 гидравлических цилиндра", "Защита от повреждений", "Захват бревен", "Надежная конструкция"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "4-in-1-bucket",
+    "image": "/images/products/buckets/4-in-1-bucket-main.webp",
+    "name": {
+      "lt": "4-in-1 kaušas",
+      "en": "4-in-1 bucket",
+      "ru": "Ковш 4-в-1"
+    },
+    "excerpt": {
+      "lt": "Daugiafunkcis kaušas su griebtuvu, lyginimu ir stumdymu.",
+      "en": "Multi-function bucket with grapple, leveling and pushing.",
+      "ru": "Многофункциональный ковш с грейфером, выравниванием и толканием."
+    },
+    "description": {
+      "lt": "4-in-1 kaušas sujungia keturias funkcijas: kasimą, griebimą, lyginimą ir stumdymą. Idealus universaliems darbams su vienu priedu.",
+      "en": "4-in-1 bucket combines four functions: digging, gripping, leveling and pushing. Ideal for universal work with one attachment.",
+      "ru": "Ковш 4-в-1 объединяет четыре функции: копание, захват, выравнивание и толкание. Идеален для универсальной работы с одним навесным оборудованием."
+    },
+    "features": {
+      "lt": ["Kasimas", "Griebimas", "Lyginimas", "Stumdymas"],
+      "en": ["Digging", "Gripping", "Leveling", "Pushing"],
+      "ru": ["Копание", "Захват", "Выравнивание", "Толкание"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "high-tip-bucket",
+    "image": "/images/products/buckets/high-tip-bucket-main.webp",
+    "name": {
+      "lt": "Aukšto išpylimo kaušas",
+      "en": "High tip bucket",
+      "ru": "Ковш высокой разгрузки"
+    },
+    "excerpt": {
+      "lt": "Kaušas su aukštu išpylimo tašku, skirtas darbui su aukštais konteineriais.",
+      "en": "Bucket with high discharge point for working with tall containers.",
+      "ru": "Ковш с высокой точкой разгрузки для работы с высокими контейнерами."
+    },
+    "description": {
+      "lt": "Aukšto išpylimo kaušas leidžia išpilti medžiagas į aukštus konteinerius ar sunkvežimius. Specialus dizainas užtikrina efektyvų išpylimą.",
+      "en": "High tip bucket allows dumping materials into tall containers or trucks. Special design ensures efficient discharge.",
+      "ru": "Ковш высокой разгрузки позволяет выгружать материалы в высокие контейнеры или грузовики. Специальный дизайн обеспечивает эффективную разгрузку."
+    },
+    "features": {
+      "lt": ["Aukštas išpylimas", "Aukšti konteineriai", "Efektyvus dizainas", "Sunkvežimių krovimas"],
+      "en": ["High discharge", "Tall containers", "Efficient design", "Truck loading"],
+      "ru": ["Высокая разгрузка", "Высокие контейнеры", "Эффективный дизайн", "Загрузка грузовиков"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "skeleton-bucket",
+    "image": "/images/products/buckets/skeleton-bucket-main.webp",
+    "name": {
+      "lt": "Grotelių kaušas",
+      "en": "Skeleton bucket",
+      "ru": "Решетчатый ковш"
+    },
+    "excerpt": {
+      "lt": "Kaušas su grotelėmis smulkių medžiagų atskyrimui.",
+      "en": "Bucket with grates for separating fine materials.",
+      "ru": "Ковш с решетками для отделения мелких материалов."
+    },
+    "description": {
+      "lt": "Grotelių kaušas skirtas medžiagų rūšiavimui ir smulkių frakcijų atskyrimui. Grotelės leidžia prakristi smulkioms medžiagoms, palikdamos stambias.",
+      "en": "Skeleton bucket designed for material sorting and fine fraction separation. Grates allow fine materials to fall through while retaining coarse ones.",
+      "ru": "Решетчатый ковш предназначен для сортировки материалов и отделения мелких фракций. Решетки позволяют мелким материалам проваливаться, оставляя крупные."
+    },
+    "features": {
+      "lt": ["Medžiagų rūšiavimas", "Smulkių frakcijų atskyrimas", "Grotelių konstrukcija", "Efektyvus filtravimas"],
+      "en": ["Material sorting", "Fine fraction separation", "Grate construction", "Efficient filtering"],
+      "ru": ["Сортировка материалов", "Отделение мелких фракций", "Решетчатая конструкция", "Эффективная фильтрация"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "v-type-bucket",
+    "image": "/images/products/buckets/v-type-bucket-main.webp",
+    "name": {
+      "lt": "V formos kaušas",
+      "en": "V-type bucket",
+      "ru": "V-образный ковш"
+    },
+    "excerpt": {
+      "lt": "Specialios V formos kaušas griovių kasimui.",
+      "en": "Special V-shaped bucket for ditch digging.",
+      "ru": "Специальный V-образный ковш для рытья канав."
+    },
+    "description": {
+      "lt": "V formos kaušas specialiai sukurtas griovių kasimui ir drenažo sistemų įrengimui. Unikali forma užtikrina tikslų ir efektyvų kasimą.",
+      "en": "V-type bucket specially designed for ditch digging and drainage system installation. Unique shape ensures precise and efficient digging.",
+      "ru": "V-образный ковш специально разработан для рытья канав и установки дренажных систем. Уникальная форма обеспечивает точное и эффективное копание."
+    },
+    "features": {
+      "lt": ["Griovių kasimas", "Drenažo sistemos", "V forma", "Tikslus kasimas"],
+      "en": ["Ditch digging", "Drainage systems", "V-shape", "Precise digging"],
+      "ru": ["Рытье канав", "Дренажные системы", "V-форма", "Точное копание"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "atv-towed-sand-gravel-spreader",
+    "image": "/images/products/spreaders/atv-towed-sand-gravel-spreader-main.webp",
+    "name": {
+      "lt": "ATV/UTV velkamas smėlio/žvyro barstytuvas",
+      "en": "ATV/UTV towed sand/gravel spreader",
+      "ru": "Буксируемый разбрасыватель песка/гравия ATV/UTV"
+    },
+    "excerpt": {
+      "lt": "Velkamas barstytuvas didesniam našumui ir tūriui.",
+      "en": "Towed spreader for higher performance and volume.",
+      "ru": "Буксируемый разбрасыватель для повышенной производительности и объема."
+    },
+    "description": {
+      "lt": "Velkamas smėlio ir žvyro barstytuvas ATV/UTV transportui. Didesnis tūris ir našumas nei stumiamas modelis, idealus didesnėms teritorijoms.",
+      "en": "Towed sand and gravel spreader for ATV/UTV transport. Larger volume and performance than push model, ideal for larger areas.",
+      "ru": "Буксируемый разбрасыватель песка и гравия для транспорта ATV/UTV. Больший объем и производительность, чем толкаемая модель, идеален для больших площадей."
+    },
+    "features": {
+      "lt": ["Velkama konstrukcija", "Didesnis tūris", "Aukštas našumas", "Didesnės teritorijos"],
+      "en": ["Towed construction", "Larger volume", "High performance", "Larger areas"],
+      "ru": ["Буксируемая конструкция", "Больший объем", "Высокая производительность", "Большие площади"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "grading-rotator",
+    "image": "/images/products/blades/grading-rotator-main.webp",
+    "name": {
+      "lt": "Lyginimo rotatorius",
+      "en": "Grading rotator",
+      "ru": "Планировочный ротатор"
+    },
+    "excerpt": {
+      "lt": "Besisukantis lyginimo įrankis tiksliam paviršių formavimui.",
+      "en": "Rotating grading tool for precise surface shaping.",
+      "ru": "Вращающийся планировочный инструмент для точного формирования поверхностей."
+    },
+    "description": {
+      "lt": "Lyginimo rotatorius su besisukančiu mechanizmu tiksliam paviršių lyginimui ir formavimui. Idealus kelių, aikštelių ir šlaitų paruošimui.",
+      "en": "Grading rotator with rotating mechanism for precise surface leveling and shaping. Ideal for road, area and slope preparation.",
+      "ru": "Планировочный ротатор с вращающимся механизмом для точного выравнивания и формирования поверхностей. Идеален для подготовки дорог, площадок и склонов."
+    },
+    "features": {
+      "lt": ["Besisukantis mechanizmas", "Tikslus lyginimas", "Paviršių formavimas", "Kelių paruošimas"],
+      "en": ["Rotating mechanism", "Precise leveling", "Surface shaping", "Road preparation"],
+      "ru": ["Вращающийся механизм", "Точное выравнивание", "Формирование поверхности", "Подготовка дорог"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "lever-bucket",
+    "image": "/images/products/blades/lever-bucket-main.webp",
+    "name": {
+      "lt": "Svertinis kaušas",
+      "en": "Lever bucket",
+      "ru": "Рычажный ковш"
+    },
+    "excerpt": {
+      "lt": "Kaušas su svertinio tipo valdymu didesnei jėgai.",
+      "en": "Bucket with lever-type control for greater force.",
+      "ru": "Ковш с рычажным управлением для большей силы."
+    },
+    "description": {
+      "lt": "Svertinis kaušas su specialiu valdymo mechanizmu, kuris padidina kasimo jėgą ir tikslumą. Idealus sunkiems gruntams ir tiksliam darbui.",
+      "en": "Lever bucket with special control mechanism that increases digging force and precision. Ideal for heavy soils and precise work.",
+      "ru": "Рычажный ковш со специальным механизмом управления, который увеличивает силу копания и точность. Идеален для тяжелых грунтов и точной работы."
+    },
+    "features": {
+      "lt": ["Svertinis valdymas", "Didesnė jėga", "Tikslus darbas", "Sunkūs gruntai"],
+      "en": ["Lever control", "Greater force", "Precise work", "Heavy soils"],
+      "ru": ["Рычажное управление", "Большая сила", "Точная работа", "Тяжелые грунты"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "mounting-brackets-verachtert",
+    "image": "/images/products/mounting/mounting-brackets-verachtert-main.webp",
+    "name": {
+      "lt": "Tvirtinimo laikikliai (Verachtert tipas)",
+      "en": "Mounting brackets (Verachtert type)",
+      "ru": "Крепежные кронштейны (тип Verachtert)"
+    },
+    "excerpt": {
+      "lt": "Tvirtinimo laikikliai pagal Verachtert standartą.",
+      "en": "Mounting brackets according to Verachtert standard.",
+      "ru": "Крепежные кронштейны по стандарту Verachtert."
+    },
+    "description": {
+      "lt": "Tvirtinimo laikikliai pagal Verachtert standartą, skirti greitos jungties sistemoms. Užtikrina patikimą ir greitą priedų keitimą.",
+      "en": "Mounting brackets according to Verachtert standard for quick hitch systems. Ensures reliable and fast attachment changes.",
+      "ru": "Крепежные кронштейны по стандарту Verachtert для систем быстрой сцепки. Обеспечивает надежную и быструю смену навесного оборудования."
+    },
+    "features": {
+      "lt": ["Verachtert standartas", "Greita jungtis", "Patikimas tvirtinimas", "Greitas keitimas"],
+      "en": ["Verachtert standard", "Quick hitch", "Reliable mounting", "Fast changes"],
+      "ru": ["Стандарт Verachtert", "Быстрая сцепка", "Надежное крепление", "Быстрая смена"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "tvirtinimo-laikikliai",
+    "image": "/images/products/mounting/tvirtinimo-laikikliai-main.webp",
+    "name": {
+      "lt": "Tvirtinimo laikikliai",
+      "en": "Mounting brackets",
+      "ru": "Крепежные кронштейны"
+    },
+    "excerpt": {
+      "lt": "S-type, Verachtert, Wheel loader standartai.",
+      "en": "S-type, Verachtert, Wheel loader standards.",
+      "ru": "Стандарты S-type, Verachtert, Wheel loader."
+    },
+    "description": {
+      "lt": "Tvirtinimo laikikliai. S-type, Verachtert, Wheel loader standartai.",
+      "en": "Mounting brackets. S-type, Verachtert, Wheel loader standards.",
+      "ru": "Крепежные кронштейны. Стандарты S-type, Verachtert, Wheel loader."
+    },
+    "features": {
+      "lt": ["S-type standartas", "Verachtert", "Wheel loader", "Universalūs tvirtinimai"],
+      "en": ["S-type standard", "Verachtert", "Wheel loader", "Universal mountings"],
+      "ru": ["Стандарт S-type", "Verachtert", "Wheel loader", "Универсальные крепления"]
+    },
+    "specsTable": null
+  },
+  {
+    "slug": "mounting-brackets-wheel-loader",
+    "image": "/images/products/mounting/mounting-brackets-wheel-loader-main.webp",
+    "name": {
+      "lt": "Tvirtinimo laikikliai (ratinių krautuvų)",
+      "en": "Mounting brackets (wheel loaders)",
+      "ru": "Крепежные кронштейны (колесные погрузчики)"
+    },
+    "excerpt": {
+      "lt": "Specialūs tvirtinimo laikikliai ratiniams krautuvams.",
+      "en": "Special mounting brackets for wheel loaders.",
+      "ru": "Специальные крепежные кронштейны для колесных погрузчиков."
+    },
+    "description": {
+      "lt": "Tvirtinimo laikikliai specialiai sukurti ratiniams krautuvams. Pritaikyti populiariausiems ratinių krautuvų modeliams ir jų tvirtinimo sistemoms.",
+      "en": "Mounting brackets specially designed for wheel loaders. Adapted to the most popular wheel loader models and their mounting systems.",
+      "ru": "Крепежные кронштейны, специально разработанные для колесных погрузчиков. Адаптированы к самым популярным моделям колесных погрузчиков и их системам крепления."
+    },
+    "features": {
+      "lt": ["Ratiniai krautuvai", "Specialus dizainas", "Populiarūs modeliai", "Tvirtinimo sistemos"],
+      "en": ["Wheel loaders", "Special design", "Popular models", "Mounting systems"],
+      "ru": ["Колесные погрузчики", "Специальный дизайн", "Популярные модели", "Системы крепления"]
+    },
+    "specsTable": null
+  }
+]

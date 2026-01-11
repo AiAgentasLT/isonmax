@@ -1,0 +1,193 @@
+{
+  "nav": {
+    "about": "Apie",
+    "products": "Produktai",
+    "contact": "Kontaktai"
+  },
+  "cta": {
+    "getQuote": "Gauti pasiūlymą",
+    "viewProjects": "Peržiūrėti produktus",
+    "submitRequest": "Pateikti užklausą",
+    "backToCatalog": "Atgal į katalogą",
+    "sendDrawings": "Atsiųsti brėžinius",
+    "contactUs": "Susisiekti",
+    "viewAll": "Peržiūrėti visus",
+    "learnMore": "Sužinoti daugiau",
+    "allContacts": "Visi kontaktai"
+  },
+  "hero": {
+    "title": "Preciziška metalo gamyba nuo idėjos iki serijinės gamybos",
+    "subtitle": ""
+  },
+  "sections": {
+    "services": "Paslaugos",
+    "about": "Apie ISON LT",
+    "contact": "Susisiekime",
+    "certifications": "Sertifikatai ir standartai",
+    "relatedProducts": "Susiję produktai",
+    "faq": "Dažnai užduodami klausimai"
+  },
+  "catalog": {
+    "title": "Produktų katalogas",
+    "searchPlaceholder": "Ieškoti produktų...",
+    "view": "Peržiūrėti",
+    "found": "Rasta produktų",
+    "allProducts": "Kiti nestandartiniai projektai",
+    "allProductsSubtitle": "Individualūs sprendimai pagal kliento poreikius",
+    "noProducts": "Produktų nerasta",
+    "tryDifferent": "Pabandykite kitą paieškos terminą",
+    "categories": "Kategorijos",
+    "viewProduct": "Peržiūrėti produktą",
+    "getQuote": "Gauti pasiūlymą",
+    "notFound": "Kategorija nerasta",
+    "backToCategories": "Atgal į kategorijas",
+    "productTypes": "Produktų tipai"
+  },
+  "product": {
+    "backToCatalog": "Atgal į katalogą",
+    "specs": "Techninės specifikacijos",
+    "applications": "Pritaikymas",
+    "materials": "Medžiagos",
+    "options": "Pasirinkimai",
+    "requestQuote": "Gauti pasiūlymą",
+    "description": "Aprašymas",
+    "features": "Ypatybės",
+    "quality": "Kokybė",
+    "notFound": "Produktas nerastas",
+    "backToProducts": "Grįžti į produktų katalogą"
+  },
+  "contact": {
+    "title": "Parašykite mums",
+    "subtitle": "Susisiekite su mumis bet kuriuo jums patogiu būdu",
+    "quoteModalDescription": "Palikite kontaktus, aprašykite poreikį ir pridėkite brėžinius. Atsakysime el. paštu per 24 val.",
+    "contactInfo": "Kontaktinė informacija",
+    "name": "Vardas ir pavardė",
+    "company": "Įmonė (nebūtina)",
+    "email": "El. paštas",
+    "phone": "Telefonas",
+    "message": "Aprašykite poreikį: kiekiai, medžiagos, terminai, specialūs reikalavimai...",
+    "files": "Brėžiniai ir dokumentai",
+    "filesHint": "Vilkite failus čia arba spustelėkite",
+    "filesSupported": "STEP, DXF, DWG, PDF (iki 25 MB)",
+    "attachedFiles": "Pridėti failai:",
+    "formSubject": "ISON LT kontaktų forma",
+    "privacy": "Sutinku su privatumo politika ir duomenų tvarkymu užklausos apdorojimo tikslais.",
+    "privacyLink": "privatumo politika",
+    "send": "Siųsti žinutę",
+    "sending": "Siunčiama...",
+    "workingHours": "Darbo laikas",
+    "workingTime": "Pr-Pn: 8:00-17:00",
+    "followUs": "Sekite mus",
+    "quickRequest": "Greita užklausa",
+    "quickRequestDesc": "Palikite kontaktus ir susisieksime su jumis."
+  },
+  "about": {
+    "title": "Apie ISON LT",
+    "description": "ISON LT – metalo gamybos partneris Lietuvoje. Atliekame lakštinio metalo pjovimą, CNC apdirbimą, lenkimą, suvirinimą, paviršiaus padengimą ir galutinį surinkimą. Dirbame su LT ir ES klientais, užtikrindami kokybę ir terminus.",
+    "experience": "metų patirtis",
+    "orders": "įvykdytų užsakymų",
+    "onTime": "pristatymų laiku"
+  },
+  "services": {
+    "sheetCutting": {
+      "title": "Lakštinio metalo pjovimas",
+      "description": "Fiber lazeriu ir plazma. Detalių iškirpimas pagal DXF/DWG brėžinius."
+    },
+    "bendingForming": {
+      "title": "Lenkimas ir formavimas",
+      "description": "CNC presai, aukštas tikslumas ir pakartojamumas visoms detalėms."
+    },
+    "cncMachining": {
+      "title": "CNC apdirbimas",
+      "description": "Frezavimas, tekinimas; aliuminis, plienas, INOX, žalvaris."
+    },
+    "welding": {
+      "title": "Suvirinimas",
+      "description": "MIG/MAG/TIG procesai. Sertifikuoti suvirintojai pagal EN standartus."
+    },
+    "surfaceFinishing": {
+      "title": "Paviršiaus paruošimas ir padengimas",
+      "description": "Smėliavimas, miltelinis dažymas, cinkavimas per partnerius."
+    },
+    "assemblyLogistics": {
+      "title": "Surinkimas ir logistika",
+      "description": "Mazgų surinkimas, pakavimas, pristatymas Lietuvoje ir ES."
+    }
+  },
+  "forms": {
+    "required": "Prašome sutikti su privatumo politika",
+    "fileSizeError": "Failų dydis negali viršyti 25 MB",
+    "fileTypeError": "Palaikomi tik STEP, DXF, DWG, PDF failai",
+    "success": "Ačiū! Jūsų užklausa išsiųsta. Susisieksime el. paštu per 24 val.",
+    "successContact": "Ačiū! Susisieksime el. paštu.",
+    "error": "Klaida siunčiant užklausą. Bandykite dar kartą.",
+    "cancel": "Atšaukti",
+    "close": "Uždaryti"
+  },
+  "footer": {
+    "description": "Preciziška metalo gamyba Lietuvoje: lakštinio metalo pjovimas, CNC apdirbimas, lenkimas, suvirinimas, paviršiaus padengimas ir surinkimas.",
+    "quickLinks": "Greitos nuorodos",
+    "privacyPolicy": "Privatumo politika",
+    "cookieSettings": "Slapukų nuostatos",
+    "followUs": "Sekite mus",
+    "allRightsReserved": "Visos teisės saugomos.",
+    "companyInfo": "MB \"ISON LT\" | Įmonės kodas: 305645068 | PVM mokėtojo kodas: LT100013497315"
+  },
+  "notFound": {
+    "title": "Puslapis nerastas",
+    "description": "Atsiprašome, bet ieškomas puslapis neegzistuoja arba buvo perkeltas.",
+    "backHome": "Grįžti į pradžią",
+    "viewProducts": "Peržiūrėti produktus"
+  },
+  "certifications": {
+    "iso9001": "Kokybės vadybos sistema užtikrina nuoseklų procesų valdymą",
+    "en1090": "Plieno konstrukcijų gamybos sertifikatas pagal ES standartus",
+    "wpsWpqr": "Suvirinimo procedūrų specifikacijos ir kvalifikacijos",
+    "materialTraceability": {
+      "name": "Medžiagų atsekamumas",
+      "description": "Pilnas medžiagų kilmės ir kokybės kontrolės dokumentavimas"
+    },
+    "measurementProtocols": {
+      "name": "Matavimo protokolai",
+      "description": "Tikslūs matavimo ataskaitos kiekvienam gaminiui"
+    }
+  },
+  "categories": {
+    "all": {
+      "title": "Visi produktai",
+      "subtitle": "Visas produktų katalogas"
+    },
+    "buckets": {
+      "title": "Kaušai",
+      "subtitle": "Universalūs kaušai krautuvams"
+    },
+    "grapples": {
+      "title": "Greiferiai ir žnyplės",
+      "subtitle": "Griebimo sprendimai"
+    },
+    "spreaders": {
+      "title": "Barstytuvaī ir maišytuvai",
+      "subtitle": "Barstymo ir maišymo įranga"
+    },
+    "blades": {
+      "title": "Peiliai ir plūgai",
+      "subtitle": "Planiravimo ir valymo įranga"
+    },
+    "trailers": {
+      "title": "Priekabos ir transportas",
+      "subtitle": "Transporto sprendimai"
+    },
+    "mounting": {
+      "title": "Tvirtinimo elementai ir adapteriai",
+      "subtitle": "Tvirtinimo sprendimai"
+    },
+    "containers": {
+      "title": "Konteineriai",
+      "subtitle": "Hardox konteineriai"
+    },
+    "special": {
+      "title": "Specialūs ir kiti priedai",
+      "subtitle": "Specializuoti sprendimai"
+    }
+  }
+}

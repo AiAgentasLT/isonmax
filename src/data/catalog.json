@@ -1,0 +1,126 @@
+{
+  "categories": [
+    {
+      "title": "Clamshell buckets",
+      "slug": "clamshell-buckets",
+      "hero": "/images/products/clamshell-hero.jpg",
+      "intro": "Universalūs griebtuvai akmenims, šakoms, atliekoms; saugūs cilindrai, žemi profiliai, greitas atsidarymas.",
+      "subcategories": [
+        {
+          "title": "Clamshell series",
+          "slug": "series",
+          "images": ["/images/products/clamshell-1.jpg","/images/products/clamshell-2.jpg"],
+          "models": [
+            { "model": "CB-350", "bar": 200, "volume_l": 350, "length_mm": 1400, "width_mm": 560, "height_mm": 590, "height_top_mm": 910 },
+            { "model": "CB-500", "bar": 200, "volume_l": 500, "length_mm": 1600, "width_mm": 800, "height_mm": 620, "height_top_mm": 960 },
+            { "model": "CB-700", "bar": 200, "volume_l": 700, "length_mm": 1600, "width_mm": 1060, "height_mm": 620, "height_top_mm": 960 }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frontal attachments",
+      "slug": "frontal-attachments",
+      "hero": "/images/products/frontal-hero.jpg",
+      "intro": "Kaušai teleskopiniams ir ratiniams krautuvams. Hardox 450/S355, dvigubi peiliai pagal poreikį.",
+      "subcategories": [
+        {
+          "title": "Universal bucket",
+          "slug": "universal-bucket",
+          "intro": "Tvirtas universalus kaušas su šoninėmis pertvaromis ir sutvirtinimais.",
+          "models": [
+            { "model": "FB-140", "width_mm": 1400, "volume_l": 580, "weight_kg": 153, "machine_t": "2–6" },
+            { "model": "FB-240", "width_mm": 2400, "volume_l": 1370, "weight_kg": 320, "machine_t": "4–6" }
+          ]
+        },
+        {
+          "title": "Leveler bucket",
+          "slug": "leveler-bucket",
+          "intro": "Žemas, platus, ilgu dugnu – patogiam lyginimui. S355/Hardox 450.",
+          "models": [
+            { "model": "LB-15", "height_mm": 1500, "width_mm": 550, "volume_l": 670, "weight_kg": 280 }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Excavator accessories",
+      "slug": "excavator-accessories",
+      "hero": "/images/products/excavator-hero.jpg",
+      "intro": "Kaušai ir priedai daugumai ekskavatorių; S30–S80 jungtys pagal užsakymą.",
+      "subcategories": [
+        {
+          "title": "Slope bucket",
+          "slug": "slope-bucket",
+          "models": [
+            { "model": "SB-150", "width_mm": 1500, "height_mm": 945, "volume_l": 650, "weight_kg": 540, "machine_t": "10–16" }
+          ]
+        },
+        {
+          "title": "Hydraulic tilt bucket",
+          "slug": "hydraulic-tilt-bucket",
+          "intro": "Kampinis lyginimas be brangaus tilt-quick. Prisijungia prie AUX ar kūjo hidraulikos.",
+          "models": [
+            { "model": "TB-150H", "width_mm": 1500, "height_mm": 562, "volume_l": 190, "weight_kg": 240, "machine_t": "6–10" }
+          ]
+        },
+        {
+          "title": "Pallet forks",
+          "slug": "pallet-forks",
+          "models": [
+            { "model": "PF 12-25", "width_mm": 1200, "capacity_kg": 2500 },
+            { "model": "PF 12-50", "width_mm": 1200, "capacity_kg": 5000 }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hardox hooklift containers",
+      "slug": "hardox-containers",
+      "hero": "/images/products/hardox-hero.jpg",
+      "intro": "Hardox hook-lift konteineriai įvairioms paskirtims, pagal individualius brėžinius.",
+      "subcategories": [
+        { "title": "Custom builds", "slug": "custom", "specs": { "material": "Hardox 450/500, S355", "finishing": "Gruntas/dažai, cinkavimas pagal poreikį" } }
+      ]
+    },
+    {
+      "title": "Spreaders & Snow plows",
+      "slug": "spreaders-snow",
+      "hero": "/images/products/snow-hero.jpg",
+      "intro": "Smėliapylės ir sniego peiliai – ATV/UTV, krautuvams ir kt.",
+      "subcategories": [
+        { "title": "Sand spreader SP-100", "slug": "sp-100", "models": [ { "model": "SP-100", "operating_width_mm": 1000, "length_mm": 1890, "height_mm": 730, "volume_l": 290, "weight_kg": 90, "wheels": "4.00-8" } ] },
+        { "title": "Pushed snow plow", "slug": "sp-60", "models": [ { "model": "SP-60", "operating_width_mm": 600, "length_mm": 820, "height_mm": 500, "volume_l": 30, "weight_kg": 36, "wheels": "4.00-8" } ] },
+        { "title": "ATV/UTV snow plow", "slug": "atv-snow", "models": [ { "model": "SB-120", "length_mm": 1500, "height_mm": 490, "weight_kg": 50 }, { "model": "SB-180", "length_mm": 1800, "height_mm": 490, "weight_kg": 70 } ] },
+        { "title": "Snow plow (forklifts)", "slug": "forklift-snow", "models": [ { "model": "SP-200", "width_mm": 2000, "height_mm": 525, "weight_kg": 180 }, { "model": "SP-250", "width_mm": 2500, "height_mm": 525, "weight_kg": 205 } ] }
+      ]
+    },
+    {
+      "title": "ATV/UTV accessories",
+      "slug": "atv-utv",
+      "hero": "/images/products/atv-hero.jpg",
+      "intro": "Priekabos ir įranga mažiems traktoriams, ATV ir UTV.",
+      "subcategories": [
+        { "title": "Trailers D-series", "slug": "d-series", "models": [ { "model": "D-2", "payload_kg": 750, "capacity_m3": 0.6, "body_length_mm": 1500, "body_width_mm": 1000, "axles": 2, "brakes": "without" }, { "model": "D-3", "payload_kg": 750, "capacity_m3": 0.82, "body_length_mm": 1800, "body_width_mm": 1200, "axles": 2, "brakes": "without" } ] },
+        { "title": "Wood trailer MT-2", "slug": "mt-2", "specs": { "payload_kg": 900, "self_weight_with_body_kg": 210, "overall_min_mm": 2630, "overall_max_mm": 3850, "width_min_mm": 1202, "width_max_mm": 1502, "total_length_mm": 2850, "axles": 2, "brakes": "without" } },
+        { "title": "2-in-1 wood & gravel MT-2B", "slug": "mt-2b", "specs": { "payload_kg": 900, "body_length_mm": 2037, "body_width_mm": 1070, "side_height_mm": 458, "capacity_m3": 0.72, "tipping_angle_deg": 37, "total_length_mm": 2850, "axles": 2, "brakes": "without" } }
+      ]
+    },
+    {
+      "title": "Wood pressing machine",
+      "slug": "wood-press",
+      "hero": "/images/products/press-hero.jpg",
+      "intro": "Stogo santvarų presas, pritaikomas pagal poreikį.",
+      "subcategories": [
+        { "title": "Roof truss press", "slug": "roof-truss-press", "images": ["/images/products/press-1.jpg","/images/products/press-2.jpg"] }
+      ]
+    },
+    {
+      "title": "Non-standard metal products",
+      "slug": "non-standard",
+      "hero": "/images/products/nonstandard-hero.jpg",
+      "intro": "Nestandartiniai metalo gaminiai pagal individualius brėžinius.",
+      "subcategories": []
+    }
+  ]
+}
